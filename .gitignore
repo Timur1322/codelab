@@ -1,0 +1,11 @@
+node_modules/
+dist/
+coverage/
+*.local
+*.log
+.env
+.env.*
+*.tsbuildinfo
+.DS_Store
+SPEC.md
+HANDOFF.md
